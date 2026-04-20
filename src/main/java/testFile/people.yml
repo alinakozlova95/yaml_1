@@ -1,0 +1,50 @@
+people:
+  - firstName: Иван
+    lastName: Петров
+    middleName: Сергеевич
+    danceStyle: Вальс
+  - firstName: Мария
+    lastName: Иванова
+    middleName: Александровна
+    danceStyle: Танго
+  - firstName: Алексей
+    lastName: Смирнов
+    middleName: Дмитриевич
+    danceStyle: Хип-хоп
+  - firstName: Елена
+    lastName: Кузнецова
+    middleName: Викторовна
+    danceStyle: Балет
+  - firstName: Дмитрий
+    lastName: Попов
+    middleName: Андреевич
+    danceStyle: Брейк-данс
+  - firstName: Анна
+    lastName: Соколова
+    middleName: Павловна
+    danceStyle: Сальса
+  - firstName: Сергей
+    lastName: Михайлов
+    middleName: Николаевич
+    danceStyle: Румба
+  - firstName: Ольга
+    lastName: Новикова
+    middleName: Игоревна
+    danceStyle: Ча-ча-ча
+  - firstName: Максим
+    lastName: Фёдоров
+    middleName: Олегович
+    danceStyle: Джаз-модерн
+  - firstName: Татьяна
+    lastName: Морозова
+    middleName: Борисовна
+    danceStyle: Фламенко
+  - firstName: Андрей
+    lastName: Волков
+    middleName: Петрович
+    danceStyle: Свинг
+  - firstName: Светлана
+    lastName: Зайцева
+    middleName: Романовна
+    danceStyle: Контемпорари
+
